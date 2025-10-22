@@ -1,0 +1,1 @@
+{"version":3,"file":"redirects.js","sourceRoot":"","sources":["../../src/internal/redirects.ts"],"names":[],"mappings":";;;AAAA,4DAA0D;AAAjD,uHAAA,iBAAiB,OAAA","sourcesContent":["export { getRedirectModule } from '../getRoutesRedirects';\n"]}
